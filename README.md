@@ -78,7 +78,15 @@
 
 ---
 
-### 📊 GitHub Analytics & Contribution Visuals
+### 🐍 Contribution Snake & Analytics
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshitChoudhary75/HarshitChoudhary75/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarshitChoudhary75/HarshitChoudhary75/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/HarshitChoudhary75/HarshitChoudhary75/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
 
 <div align="center">
   <img height="175em" src="https://github-readme-stats.vercel.app/api?username=HarshitChoudhary75&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
@@ -87,8 +95,4 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=HarshitChoudhary75&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HarshitChoudhary75&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Contribution Activity Graph" />
 </div>
