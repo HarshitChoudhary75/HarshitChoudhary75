@@ -78,13 +78,13 @@
 
 ---
 
-### 🐍 Contribution Snake & Analytics
+### 👾 Pac-Man Contribution Graph & Analytics
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshitChoudhary75/HarshitChoudhary75/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarshitChoudhary75/HarshitChoudhary75/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/HarshitChoudhary75/HarshitChoudhary75/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarshitChoudhary75/HarshitChoudhary75/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HarshitChoudhary75/HarshitChoudhary75/output/pacman-contribution-graph.svg" />
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/HarshitChoudhary75/HarshitChoudhary75/output/pacman-contribution-graph.svg" />
   </picture>
 </div>
 
